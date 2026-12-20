@@ -12,6 +12,20 @@ single, lightweight system tray popup. External monitors are controlled via
 DDC/CI and internal laptop panels via systemd-logind, so it works across a wide
 range of hardware without elevated privileges.
 
+## Screenshots
+
+| Brightness center | Tray menu | Settings window |
+|---|---|---|
+| <img src="docs/screenshots/brightness-popup.webp" width="270" alt="Brightness center popup with per-monitor sliders and preset tick marks"/> | <img src="docs/screenshots/tray-menu.webp" width="270" alt="Tray menu with brightness presets and controls"/> | <img src="docs/screenshots/settings-ui.webp" width="270" alt="Settings dialog, UI tab"/> |
+
+- **Brightness center** — per-monitor sliders for DDC/CI and internal
+  displays, an "All Monitors" master slider, preset tick marks/snap points,
+  and the night filter.
+- **Tray menu** — one-click brightness presets, per-monitor panel, day/night
+  schedule toggle, config reload, and settings.
+- **Settings window** — General / UI / Behavior / Advanced tabs; popup
+  behavior and the configured presets.
+
 ---
 
 ## Overview
@@ -313,6 +327,8 @@ EOF
 twinkle-linux/
 ├── README.md              This file
 ├── LICENSE                MIT license
+├── docs/
+│   └── screenshots/       UI screenshots used by this README
 ├── twinkle-rust/          Primary Rust implementation (GTK4 + ksni)
 │   ├── Cargo.toml
 │   ├── src/               Application source
